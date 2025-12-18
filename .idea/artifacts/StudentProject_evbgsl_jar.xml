@@ -1,0 +1,6 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="StudentProject_evbgsl:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/StudentProject_evbgsl_jar</output-path>
+    <root id="archive" name="StudentProject_evbgsl.jar" />
+  </artifact>
+</component>
